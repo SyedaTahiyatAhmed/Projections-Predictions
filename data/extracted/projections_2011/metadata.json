@@ -1,0 +1,332 @@
+[
+  {
+    "filename": "table_001_page6.csv",
+    "page": 6,
+    "description": "Restored from previous run",
+    "table_number": 1
+  },
+  {
+    "filename": "table_002_page7.csv",
+    "page": 7,
+    "description": "Restored from previous run",
+    "table_number": 2
+  },
+  {
+    "filename": "table_003_page8.csv",
+    "page": 8,
+    "description": "Restored from previous run",
+    "table_number": 3
+  },
+  {
+    "filename": "table_004_page13.csv",
+    "page": 13,
+    "description": "Restored from previous run",
+    "table_number": 4
+  },
+  {
+    "filename": "table_005_page14.csv",
+    "page": 14,
+    "description": "Restored from previous run",
+    "table_number": 5
+  },
+  {
+    "filename": "table_006_page14.csv",
+    "page": 14,
+    "description": "Restored from previous run",
+    "table_number": 6
+  },
+  {
+    "filename": "table_007_page15.csv",
+    "page": 15,
+    "description": "Restored from previous run",
+    "table_number": 7
+  },
+  {
+    "filename": "table_008_page21.csv",
+    "page": 21,
+    "description": "Restored from previous run",
+    "table_number": 8
+  },
+  {
+    "filename": "table_009_page22.csv",
+    "page": 22,
+    "description": "Restored from previous run",
+    "table_number": 9
+  },
+  {
+    "filename": "table_010_page23.csv",
+    "page": 23,
+    "description": "Restored from previous run",
+    "table_number": 10
+  },
+  {
+    "filename": "table_011_page43.csv",
+    "page": 43,
+    "description": "Table 6: Population projection by age and sex for Nepal (medium variant), years 2026\u20132028",
+    "table_number": 11
+  },
+  {
+    "filename": "table_012_page48.csv",
+    "page": 48,
+    "description": "Summary indicators by year (2011\u20132031)",
+    "table_number": 12
+  },
+  {
+    "filename": "table_013_page49.csv",
+    "page": 49,
+    "description": "Table 8: Population projection for Nepal 2011-2031 by sex and calendar year (low variant)",
+    "table_number": 13
+  },
+  {
+    "filename": "table_014_page51.csv",
+    "page": 51,
+    "description": "Population projection by age and sex for Nepal, 2014\u20132016 (low variant)",
+    "table_number": 14
+  },
+  {
+    "filename": "table_015_page60.csv",
+    "page": 60,
+    "description": "Urban population projection by age and sex for 2026 and 2031 (medium variant)",
+    "table_number": 15
+  },
+  {
+    "filename": "table_016_page67.csv",
+    "page": 67,
+    "description": "Population projection by sex and ecological belt, 2011\u20132021 (medium variant)",
+    "table_number": 16
+  },
+  {
+    "filename": "table_017_page67.csv",
+    "page": 67,
+    "description": "Population projection by sex and ecological belt, 2026\u20132031 (medium variant)",
+    "table_number": 17
+  },
+  {
+    "filename": "table_018_page74.csv",
+    "page": 74,
+    "description": "Population projection by sex of districts for 2026 and 2031 (medium variant) \u2013 Table 13",
+    "table_number": 18
+  },
+  {
+    "filename": "table_019_page78.csv",
+    "page": 78,
+    "description": "Table 13: Population projection by sex of districts, 2011-2031 (medium variant)",
+    "table_number": 19
+  },
+  {
+    "filename": "table_020_page2.csv",
+    "page": 2,
+    "description": "Publisher contact information (Central Bureau of Statistics, Nepal)",
+    "table_number": 20
+  },
+  {
+    "filename": "table_021_page2.csv",
+    "page": 2,
+    "description": "Publication/printing details (edition, copies, price, ISBN, printed at)",
+    "table_number": 21
+  },
+  {
+    "filename": "table_022_page24.csv",
+    "page": 24,
+    "description": "Table 3: Population projection by age and sex for Nepal, 2011\u20132031 (high variant) \u2014 values for 2011\u20132013 (Total, Male, Female) by age group",
+    "table_number": 22
+  },
+  {
+    "filename": "table_023_page25.csv",
+    "page": 25,
+    "description": "Table 3: Population projection by age and sex for Nepal (high variant), showing totals and male/female counts for years 2014\u20132016",
+    "table_number": 23
+  },
+  {
+    "filename": "table_024_page26.csv",
+    "page": 26,
+    "description": "Table 3: Population projection by age and sex for Nepal (high variant), showing totals, male, and female for years 2017\u20132019",
+    "table_number": 24
+  },
+  {
+    "filename": "table_025_page27.csv",
+    "page": 27,
+    "description": "Table 3: Population projection by age and sex for Nepal (high variant), showing totals, male, and female population for 2020\u20132022 by age group.",
+    "table_number": 25
+  },
+  {
+    "filename": "table_026_page28.csv",
+    "page": 28,
+    "description": "Table 3: Population projection by age and sex for Nepal (high variant) \u2013 years 2023 to 2025",
+    "table_number": 26
+  },
+  {
+    "filename": "table_027_page29.csv",
+    "page": 29,
+    "description": "Table 3: Population projection by age and sex for Nepal (high variant), showing totals for 2026\u20132028",
+    "table_number": 27
+  },
+  {
+    "filename": "table_028_page30.csv",
+    "page": 30,
+    "description": "Table 3: Population projection by age and sex for Nepal (high variant), showing totals and male/female counts for 2029\u20132031",
+    "table_number": 28
+  },
+  {
+    "filename": "table_029_page33.csv",
+    "page": 33,
+    "description": "Table 4: Summary of population projection (medium variant) \u2013 summary indicators by year (2011\u20132020) covering fertility, mortality, immigration, and vital rates.",
+    "table_number": 29
+  },
+  {
+    "filename": "table_030_page34.csv",
+    "page": 34,
+    "description": "Table 4: Summary of population projection (medium variant) \u2014 summary indicators by year (2021\u20132031) covering fertility, mortality, immigration, and vital rates.",
+    "table_number": 30
+  },
+  {
+    "filename": "table_031_page35.csv",
+    "page": 35,
+    "description": "Summary indicators (annual births and deaths, population by sex and age-group percentages, sex ratio, dependency ratio, median age, urban/rural population and shares), 2011\u20132020",
+    "table_number": 31
+  },
+  {
+    "filename": "table_032_page36.csv",
+    "page": 36,
+    "description": "Summary indicators (annual births and deaths, population breakdown, and other demographic indicators) by year, 2021\u20132031",
+    "table_number": 32
+  },
+  {
+    "filename": "table_033_page37.csv",
+    "page": 37,
+    "description": "Table 5: Population projection for Nepal 2011\u20132031 by sex and calendar year (medium variant)",
+    "table_number": 33
+  },
+  {
+    "filename": "table_034_page38.csv",
+    "page": 38,
+    "description": "Table 6: Population projection by age and sex for Nepal (medium variant), showing totals, male and female counts for 2011\u20132013 by age group",
+    "table_number": 34
+  },
+  {
+    "filename": "table_035_page39.csv",
+    "page": 39,
+    "description": "Table 6: Population projection by age and sex for Nepal (medium variant), showing totals, male, and female for 2014\u20132016",
+    "table_number": 35
+  },
+  {
+    "filename": "table_036_page40.csv",
+    "page": 40,
+    "description": "Table 6: Population projection by age and sex for Nepal (medium variant), showing totals and male/female counts for 2017\u20132019",
+    "table_number": 36
+  },
+  {
+    "filename": "table_037_page41.csv",
+    "page": 41,
+    "description": "Table 6: Population projection by age and sex for Nepal (medium variant), showing totals and male/female counts for 2020\u20132022",
+    "table_number": 37
+  },
+  {
+    "filename": "table_038_page42.csv",
+    "page": 42,
+    "description": "Table 6: Population projection by age and sex for Nepal (medium variant), showing totals for 2023\u20132025 by age group and sex",
+    "table_number": 38
+  },
+  {
+    "filename": "table_039_page44.csv",
+    "page": 44,
+    "description": "Table 6: Population projection by age and sex for Nepal, 2029\u20132031 (medium variant)",
+    "table_number": 39
+  },
+  {
+    "filename": "table_040_page47.csv",
+    "page": 47,
+    "description": "Table 7: Summary of population projection (low variant) \u2014 summary indicators for 2011\u20132031 (fertility, mortality, immigration, vital rates, and annual births/deaths).",
+    "table_number": 40
+  },
+  {
+    "filename": "table_041_page50.csv",
+    "page": 50,
+    "description": "Table 9: Population projection by age and sex for Nepal, 2011\u20132031 (low variant) \u2014 values shown for years 2011\u20132013 (Total, Male, Female) by age group",
+    "table_number": 41
+  },
+  {
+    "filename": "table_042_page52.csv",
+    "page": 52,
+    "description": "Table 9: Population projection by age and sex for Nepal (low variant) showing totals, male, and female populations for 2017\u20132019 by age group",
+    "table_number": 42
+  },
+  {
+    "filename": "table_043_page53.csv",
+    "page": 53,
+    "description": "Table 9: Population projection by age and sex for Nepal (low variant), showing totals and male/female counts for years 2020\u20132022",
+    "table_number": 43
+  },
+  {
+    "filename": "table_044_page54.csv",
+    "page": 54,
+    "description": "Table 9: Population projection by age and sex for Nepal (low variant) showing totals, male and female for 2023\u20132025",
+    "table_number": 44
+  },
+  {
+    "filename": "table_045_page55.csv",
+    "page": 55,
+    "description": "Table 9: Population projection by age and sex for Nepal (low variant), showing totals and male/female counts for 2026\u20132028",
+    "table_number": 45
+  },
+  {
+    "filename": "table_046_page56.csv",
+    "page": 56,
+    "description": "Table 9: Population projection by age and sex for Nepal, 2011\u20132031 (low variant) \u2014 years 2029\u20132031",
+    "table_number": 46
+  },
+  {
+    "filename": "table_047_page59.csv",
+    "page": 59,
+    "description": "Table 10: Urban population projection by age and sex (medium variant) for 2011, 2016, and 2021",
+    "table_number": 47
+  },
+  {
+    "filename": "table_048_page63.csv",
+    "page": 63,
+    "description": "Table 11: Population projection by sex of Development Region (medium variant), 2011\u20132021",
+    "table_number": 48
+  },
+  {
+    "filename": "table_049_page63.csv",
+    "page": 63,
+    "description": "Table 11 (continued): Population projection by sex of Development Region (medium variant), 2026\u20132031",
+    "table_number": 49
+  },
+  {
+    "filename": "table_050_page71.csv",
+    "page": 71,
+    "description": "Table 13: Population projection by sex of districts (medium variant) for years 2011, 2016, and 2021",
+    "table_number": 50
+  },
+  {
+    "filename": "table_051_page72.csv",
+    "page": 72,
+    "description": "Table 13: Population projection by sex of districts, 2011\u20132031 (medium variant) \u2014 projected population totals by district for 2026 and 2031, split by male and female.",
+    "table_number": 51
+  },
+  {
+    "filename": "table_052_page73.csv",
+    "page": 73,
+    "description": "Table 13: Population projection by sex of districts, 2011\u20132031 (medium variant) \u2014 values shown for 2011, 2016, 2021 (Total, Male, Female).",
+    "table_number": 52
+  },
+  {
+    "filename": "table_053_page75.csv",
+    "page": 75,
+    "description": "Table 13: Population projection by sex of districts, 2011\u20132031 (medium variant) \u2014 values shown for 2011, 2016, and 2021 (Total, Male, Female) by district",
+    "table_number": 53
+  },
+  {
+    "filename": "table_054_page76.csv",
+    "page": 76,
+    "description": "Table 13: Population projection by sex of districts, 2011\u20132031 (medium variant) \u2014 projected population for 2026 and 2031 by district and sex",
+    "table_number": 54
+  },
+  {
+    "filename": "table_055_page77.csv",
+    "page": 77,
+    "description": "Table 13: Population projection by sex of districts (medium variant) for years 2011, 2016, and 2021",
+    "table_number": 55
+  }
+]

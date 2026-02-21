@@ -1,0 +1,548 @@
+[
+  {
+    "filename": "table_001_page99.csv",
+    "page": 99,
+    "description": "Table 18: Population by five year age groups and sex, NPHC 2021 (Nepal)",
+    "table_number": 1
+  },
+  {
+    "filename": "table_002_page99.csv",
+    "page": 99,
+    "description": "Table 18: Population by five year age groups and sex, NPHC 2021 (Urban/Rural - Urban Municipalities; partial table visible up to 60-64 Yrs.)",
+    "table_number": 2
+  },
+  {
+    "filename": "table_003_page100.csv",
+    "page": 100,
+    "description": "Table 18: Population by five year age groups and sex, NPHC 2021 (portion shown: age groups 65-69 to 95+ years)",
+    "table_number": 3
+  },
+  {
+    "filename": "table_004_page100.csv",
+    "page": 100,
+    "description": "Rural Municipalities: Population by five-year age group and sex (All ages through 95+ years)",
+    "table_number": 4
+  },
+  {
+    "filename": "table_005_page100.csv",
+    "page": 100,
+    "description": "Ecological Belt - Mountain: Population by five-year age group and sex (portion shown: All ages and 00-04 through 20-24 years)",
+    "table_number": 5
+  },
+  {
+    "filename": "table_006_page101.csv",
+    "page": 101,
+    "description": "Table 18: Population by five year age groups and sex, NPHC 2021 (continuation section showing age groups 25-29 to 95+ with totals, male and female counts and percents)",
+    "table_number": 6
+  },
+  {
+    "filename": "table_007_page101.csv",
+    "page": 101,
+    "description": "Hill: Population by five year age groups and sex (All Ages and 00-04 to 95+), with totals, male and female counts and percents",
+    "table_number": 7
+  },
+  {
+    "filename": "table_008_page102.csv",
+    "page": 102,
+    "description": "Table 18: Population by five year age groups and sex, NPHC 2021 (Tarai)",
+    "table_number": 8
+  },
+  {
+    "filename": "table_009_page102.csv",
+    "page": 102,
+    "description": "Table 18: Population by five year age groups and sex, NPHC 2021 (Province: Koshi) - visible portion",
+    "table_number": 9
+  },
+  {
+    "filename": "table_010_page103.csv",
+    "page": 103,
+    "description": "Table 18: Population by five year age groups and sex, NPHC 2021 (visible portions: national older age groups; Madhesh; partial Bagmati)",
+    "table_number": 10
+  },
+  {
+    "filename": "table_011_page104.csv",
+    "page": 104,
+    "description": "Table 18: Population by five year age groups and sex, NPHC 2021 (visible portion including age groups 35\u201339 to 95+ and sections for Gandaki and partial Lumbini)",
+    "table_number": 11
+  },
+  {
+    "filename": "table_012_page105.csv",
+    "page": 105,
+    "description": "Table 18: Population by five year age groups and sex, NPHC 2021 (overall)",
+    "table_number": 12
+  },
+  {
+    "filename": "table_013_page105.csv",
+    "page": 105,
+    "description": "Table 18: Karnali Province population by five year age groups and sex, NPHC 2021",
+    "table_number": 13
+  },
+  {
+    "filename": "table_014_page106.csv",
+    "page": 106,
+    "description": "Table 18: Population by five year age groups and sex, NPHC 2021 (visible rows for overall area totals by age group, and Sudur Paschim and District Taplejung sections)",
+    "table_number": 14
+  },
+  {
+    "filename": "table_015_page107.csv",
+    "page": 107,
+    "description": "Table 18: Population by five year age groups and sex, NPHC 2021 (portion shown: age groups 50-54 to 95+ years)",
+    "table_number": 15
+  },
+  {
+    "filename": "table_016_page107.csv",
+    "page": 107,
+    "description": "Sankhuwasabha: Population by five year age groups and sex (All ages through 95+ years)",
+    "table_number": 16
+  },
+  {
+    "filename": "table_017_page107.csv",
+    "page": 107,
+    "description": "Solukhumbu: Population by five year age groups and sex (partial: All ages through 15-19 years shown)",
+    "table_number": 17
+  },
+  {
+    "filename": "table_018_page108.csv",
+    "page": 108,
+    "description": "Table 18: Population by five year age groups and sex, NPHC 2021 (visible portion: age groups 20-24 to 95+ years)",
+    "table_number": 18
+  },
+  {
+    "filename": "table_019_page108.csv",
+    "page": 108,
+    "description": "Okhaldhunga district: Population by five-year age group and sex (All ages plus age groups 00-04 to 95+ years)",
+    "table_number": 19
+  },
+  {
+    "filename": "table_020_page108.csv",
+    "page": 108,
+    "description": "Khotang district: Population by five-year age group and sex (visible portion: All Ages, 00-04, 05-09, 10-14)",
+    "table_number": 20
+  },
+  {
+    "filename": "table_021_page109.csv",
+    "page": 109,
+    "description": "Table 18: Population by five year age groups and sex, NPHC 2021 (continuation section shown: ages 15-19 to 95+ years; totals, male, female by number and percent)",
+    "table_number": 21
+  },
+  {
+    "filename": "table_022_page109.csv",
+    "page": 109,
+    "description": "Bhojpur district: Population by five year age groups and sex (All ages and 00-04 to 95+; totals, male, female by number and percent)",
+    "table_number": 22
+  },
+  {
+    "filename": "table_023_page110.csv",
+    "page": 110,
+    "description": "Table 18: Population by five year age groups and sex, NPHC 2021 (Areas shown: Dhankuta and Terhathum)",
+    "table_number": 23
+  },
+  {
+    "filename": "table_024_page111.csv",
+    "page": 111,
+    "description": "Table 18: Population by five year age groups and sex, NPHC 2021 (visible portion: end of previous area plus Panchthar and partial Ilam)",
+    "table_number": 24
+  },
+  {
+    "filename": "table_025_page112.csv",
+    "page": 112,
+    "description": "Table 18: Population by five year age groups and sex, NPHC 2021 (visible portion including tail of previous area plus Jhapa and start of Morang)",
+    "table_number": 25
+  },
+  {
+    "filename": "table_026_page113.csv",
+    "page": 113,
+    "description": "Table 18: Population by five year age groups and sex, NPHC 2021 (age groups 10-14 to 95+ years)",
+    "table_number": 26
+  },
+  {
+    "filename": "table_027_page113.csv",
+    "page": 113,
+    "description": "Sunsari: Population by five year age groups and sex (All ages to 85-89 years)",
+    "table_number": 27
+  },
+  {
+    "filename": "table_028_page114.csv",
+    "page": 114,
+    "description": "Table 18: Population by five year age groups and sex, NPHC 2021 (visible portion: last two age groups for previous area, plus Udayapur and Saptari sections with Total/Male/Female number and percent)",
+    "table_number": 28
+  },
+  {
+    "filename": "table_029_page115.csv",
+    "page": 115,
+    "description": "Table 18: Population by five year age groups and sex, NPHC 2021 (visible portion: older age groups continuation plus districts Siraha and Dhanusa by age group, totals and sex breakdown)",
+    "table_number": 29
+  },
+  {
+    "filename": "table_030_page116.csv",
+    "page": 116,
+    "description": "Table 18: Population by five year age groups and sex, NPHC 2021 (age groups 30-34 to 95+ years)",
+    "table_number": 30
+  },
+  {
+    "filename": "table_031_page116.csv",
+    "page": 116,
+    "description": "Mahottari: Population by five year age groups and sex (All Ages to 95+ years)",
+    "table_number": 31
+  },
+  {
+    "filename": "table_032_page116.csv",
+    "page": 116,
+    "description": "Sarlahi: Population by five year age groups and sex (partial; All Ages to 05-09 years shown)",
+    "table_number": 32
+  },
+  {
+    "filename": "table_033_page117.csv",
+    "page": 117,
+    "description": "Table 18: Population by five year age groups and sex, NPHC 2021 (continued section shown; age groups 10-14 to 95+; totals and male/female number and percent)",
+    "table_number": 33
+  },
+  {
+    "filename": "table_034_page117.csv",
+    "page": 117,
+    "description": "Rautahat: Population by five year age groups and sex (All Ages to 85-89; totals and male/female number and percent)",
+    "table_number": 34
+  },
+  {
+    "filename": "table_035_page118.csv",
+    "page": 118,
+    "description": "Table 18: Population by five year age groups and sex, NPHC 2021 (areas shown: Bara and Parsa; columns for Total, Male, Female with Number and Percent)",
+    "table_number": 35
+  },
+  {
+    "filename": "table_036_page119.csv",
+    "page": 119,
+    "description": "Table 18: Population by five year age groups and sex, NPHC 2021 (portion shown: age groups 60\u201364 to 95+ overall, then Dolakha and Sindhupalchok sections)",
+    "table_number": 36
+  },
+  {
+    "filename": "table_037_page120.csv",
+    "page": 120,
+    "description": "Table 18: Population by five year age groups and sex, NPHC 2021 (visible portion: age groups 30-34 to 95+ years)",
+    "table_number": 37
+  },
+  {
+    "filename": "table_038_page120.csv",
+    "page": 120,
+    "description": "Rasuwa district: Population by five year age groups and sex (All ages to 95+ years)",
+    "table_number": 38
+  },
+  {
+    "filename": "table_039_page120.csv",
+    "page": 120,
+    "description": "Dhading district: Population by five year age groups and sex (visible portion: All ages, 00-04 and 05-09)",
+    "table_number": 39
+  },
+  {
+    "filename": "table_040_page121.csv",
+    "page": 121,
+    "description": "Table 18: Population by five year age groups and sex, NPHC 2021 (age groups 10\u201314 to 95+ years)",
+    "table_number": 40
+  },
+  {
+    "filename": "table_041_page121.csv",
+    "page": 121,
+    "description": "Nuwakot: Population by five year age groups and sex (All Ages and 00\u201304 to 85\u201389 years)",
+    "table_number": 41
+  },
+  {
+    "filename": "table_042_page122.csv",
+    "page": 122,
+    "description": "Table 18: Population by five year age groups and sex, NPHC 2021 (Kathmandu and Bhaktapur; by age group with total/male/female number and percent)",
+    "table_number": 42
+  },
+  {
+    "filename": "table_043_page123.csv",
+    "page": 123,
+    "description": "Table 18: Population by five year age groups and sex, NPHC 2021 (visible rows: older age groups summary at top, plus Lalitpur and partial Kavrepalanchok sections)",
+    "table_number": 43
+  },
+  {
+    "filename": "table_044_page124.csv",
+    "page": 124,
+    "description": "Table 18: Population by five year age groups and sex, NPHC 2021 (shown portion: overall rows 30\u201334 to 95+ years; and district sections for Ramechhap (all ages and 00\u201304 to 95+ years) and Sindhuli (all ages and 00\u201304 to 10\u201314 years)). Columns include Total, Male, Female (Number and Percent).",
+    "table_number": 44
+  },
+  {
+    "filename": "table_045_page125.csv",
+    "page": 125,
+    "description": "Table 18 (partial): Population by five-year age groups and sex, NPHC 2021 (rows shown: 15-19 to 95+ years)",
+    "table_number": 45
+  },
+  {
+    "filename": "table_046_page125.csv",
+    "page": 125,
+    "description": "Makwanpur: Population by five-year age groups and sex (All ages totals and 00-04 to 95+ years)",
+    "table_number": 46
+  },
+  {
+    "filename": "table_047_page126.csv",
+    "page": 126,
+    "description": "Table 18: Population by five year age groups and sex, NPHC 2021 (Areas: Chitawan and Gorkha; Total/Male/Female by number and percent).",
+    "table_number": 47
+  },
+  {
+    "filename": "table_048_page127.csv",
+    "page": 127,
+    "description": "Table 18: Population by five year age groups and sex, NPHC 2021 (visible portion showing age groups 70\u201374 to 95+ with totals, male, female numbers and percents)",
+    "table_number": 48
+  },
+  {
+    "filename": "table_049_page127.csv",
+    "page": 127,
+    "description": "Manang: Population by five year age groups and sex (All Ages and age groups 00\u201304 to 95+; totals, male, female numbers and percents)",
+    "table_number": 49
+  },
+  {
+    "filename": "table_050_page127.csv",
+    "page": 127,
+    "description": "Mustang: Population by five year age groups and sex (visible portion: All Ages and age groups 00\u201304 to 35\u201339; totals, male, female numbers and percents)",
+    "table_number": 50
+  },
+  {
+    "filename": "table_051_page128.csv",
+    "page": 128,
+    "description": "Table 18: Population by five year age groups and sex, NPHC 2021 (visible excerpt: age groups 40-44 to 95+ years)",
+    "table_number": 51
+  },
+  {
+    "filename": "table_052_page128.csv",
+    "page": 128,
+    "description": "Myagdi district: Population by five year age groups and sex (All ages to 95+ years)",
+    "table_number": 52
+  },
+  {
+    "filename": "table_053_page128.csv",
+    "page": 128,
+    "description": "Kaski district: Population by five year age groups and sex (partial: All ages, 00-04, 05-09)",
+    "table_number": 53
+  },
+  {
+    "filename": "table_054_page129.csv",
+    "page": 129,
+    "description": "Table 18: Population by five year age groups and sex, NPHC 2021 (age group totals with male and female breakdown)",
+    "table_number": 54
+  },
+  {
+    "filename": "table_055_page129.csv",
+    "page": 129,
+    "description": "Lamjung: Population by five year age groups and sex (All ages and detailed age groups)",
+    "table_number": 55
+  },
+  {
+    "filename": "table_056_page130.csv",
+    "page": 130,
+    "description": "Table 18: Population by five year age groups and sex, NPHC 2021 (Areas: Tanahu and Nawalparasi (East))",
+    "table_number": 56
+  },
+  {
+    "filename": "table_057_page131.csv",
+    "page": 131,
+    "description": "Table 18: Population by five year age groups and sex, NPHC 2021 (visible portions: upper age groups; Syangja all ages and age groups 00-04 to 95+; Parbat all ages and age groups 00-04 to 35-39)",
+    "table_number": 57
+  },
+  {
+    "filename": "table_058_page132.csv",
+    "page": 132,
+    "description": "Table 18: Population by five year age groups and sex, NPHC 2021 (continuation section showing age groups 40-44 to 95+ years)",
+    "table_number": 58
+  },
+  {
+    "filename": "table_059_page132.csv",
+    "page": 132,
+    "description": "Baglung: Population by five year age groups and sex (All ages and 00-04 to 95+ years)",
+    "table_number": 59
+  },
+  {
+    "filename": "table_060_page132.csv",
+    "page": 132,
+    "description": "Rukum (East): Population by five year age groups and sex (visible rows: All ages, 00-04, 05-09)",
+    "table_number": 60
+  },
+  {
+    "filename": "table_061_page133.csv",
+    "page": 133,
+    "description": "Table 18: Population by five year age groups and sex, NPHC 2021 (older age groups continuation shown: 10-14 to 95+ years)",
+    "table_number": 61
+  },
+  {
+    "filename": "table_062_page133.csv",
+    "page": 133,
+    "description": "Rolpa: Population by five year age groups and sex (All ages and 00-04 to 85-89 years)",
+    "table_number": 62
+  },
+  {
+    "filename": "table_063_page134.csv",
+    "page": 134,
+    "description": "Table 18: Population by five year age groups and sex, NPHC 2021 (excerpt shown for Pyuthan and Gulmi; includes Total, Male and Female numbers and percent by age group)",
+    "table_number": 63
+  },
+  {
+    "filename": "table_064_page135.csv",
+    "page": 135,
+    "description": "Table 18: Population by five year age groups and sex, NPHC 2021 (portion shown: end of previous area 60\u201395+; Arghakhanchi all ages and age groups; Palpa all ages and first age groups shown)",
+    "table_number": 64
+  },
+  {
+    "filename": "table_065_page136.csv",
+    "page": 136,
+    "description": "Table 18: Population by five year age groups and sex, NPHC 2021 (excerpt showing age groups 30-34 to 95+)",
+    "table_number": 65
+  },
+  {
+    "filename": "table_066_page136.csv",
+    "page": 136,
+    "description": "Nawalparasi (West): Population by five year age groups and sex (All ages to 95+)",
+    "table_number": 66
+  },
+  {
+    "filename": "table_067_page136.csv",
+    "page": 136,
+    "description": "Rupandehi: Population by five year age groups and sex (partial; All ages to 10-14 shown)",
+    "table_number": 67
+  },
+  {
+    "filename": "table_068_page137.csv",
+    "page": 137,
+    "description": "Table 18: Population by five year age groups and sex, NPHC 2021 (continuation/portion shown: age groups 15\u201319 to 95+ years)",
+    "table_number": 68
+  },
+  {
+    "filename": "table_069_page137.csv",
+    "page": 137,
+    "description": "Kapilbastu: Population by five year age groups and sex (All Ages to 95+ years)",
+    "table_number": 69
+  },
+  {
+    "filename": "table_070_page138.csv",
+    "page": 138,
+    "description": "Table 18: Population by five-year age groups and sex, NPHC 2021 (Areas: Dang and Banke; includes total, male, female number and percent by age group)",
+    "table_number": 70
+  },
+  {
+    "filename": "table_071_page139.csv",
+    "page": 139,
+    "description": "Table 18: Population by five year age groups and sex, NPHC 2021 (top portion shown: age groups 70\u201374 to 95+ years)",
+    "table_number": 71
+  },
+  {
+    "filename": "table_072_page139.csv",
+    "page": 139,
+    "description": "Bardiya district: Population by five year age groups and sex (All Ages through 95+ years)",
+    "table_number": 72
+  },
+  {
+    "filename": "table_073_page139.csv",
+    "page": 139,
+    "description": "Dolpa district: Population by five year age groups and sex (visible rows: All Ages through 35\u201339 years)",
+    "table_number": 73
+  },
+  {
+    "filename": "table_074_page140.csv",
+    "page": 140,
+    "description": "Table 18: Population by five year age groups and sex, NPHC 2021 (portion shown: end of previous area; full section for Mugu; beginning of Humla)",
+    "table_number": 74
+  },
+  {
+    "filename": "table_075_page141.csv",
+    "page": 141,
+    "description": "Table 18 (excerpt): Population by five-year age groups and sex, NPHC 2021 (age groups 10-14 to 95+). Columns: Total, Male, Female (Number and Percent).",
+    "table_number": 75
+  },
+  {
+    "filename": "table_076_page141.csv",
+    "page": 141,
+    "description": "Table 18 (Jumla section): Population by five-year age groups and sex, NPHC 2021 for Jumla (All Ages and age groups 00-04 to 85-89). Columns: Total, Male, Female (Number and Percent).",
+    "table_number": 76
+  },
+  {
+    "filename": "table_077_page142.csv",
+    "page": 142,
+    "description": "Table 18: Population by five year age groups and sex, NPHC 2021 (includes Kalikot and part of Dailekh)",
+    "table_number": 77
+  },
+  {
+    "filename": "table_078_page143.csv",
+    "page": 143,
+    "description": "Table 18: Population by five year age groups and sex, NPHC 2021 (rows visible: 60-64 to 95+ years; totals, male, female with number and percent)",
+    "table_number": 78
+  },
+  {
+    "filename": "table_079_page143.csv",
+    "page": 143,
+    "description": "Jajarkot: Population by five year age groups and sex (All ages and 00-04 through 95+ years; totals, male, female with number and percent)",
+    "table_number": 79
+  },
+  {
+    "filename": "table_080_page143.csv",
+    "page": 143,
+    "description": "Rukum (West): Population by five year age groups and sex (visible rows: All ages and 00-04 through 25-29 years; totals, male, female with number and percent)",
+    "table_number": 80
+  },
+  {
+    "filename": "table_081_page144.csv",
+    "page": 144,
+    "description": "Table 18: Population by five year age groups and sex, NPHC 2021 (continuation section showing ages 30\u201334 to 95+ years)",
+    "table_number": 81
+  },
+  {
+    "filename": "table_082_page144.csv",
+    "page": 144,
+    "description": "Salyan: Population by five year age group and sex (All ages and 00\u201304 to 95+ years)",
+    "table_number": 82
+  },
+  {
+    "filename": "table_083_page144.csv",
+    "page": 144,
+    "description": "Surkhet: Population by five year age group and sex (partial section shown: All ages, 00\u201304, 05\u201309, 10\u201314 years)",
+    "table_number": 83
+  },
+  {
+    "filename": "table_084_page145.csv",
+    "page": 145,
+    "description": "Table 18: Population by five year age groups and sex, NPHC 2021 (overall, age groups 15\u201319 to 95+)",
+    "table_number": 84
+  },
+  {
+    "filename": "table_085_page145.csv",
+    "page": 145,
+    "description": "Bajura: Population by five year age groups and sex (All ages to 95+)",
+    "table_number": 85
+  },
+  {
+    "filename": "table_086_page146.csv",
+    "page": 146,
+    "description": "Table 18: Population by five year age groups and sex, NPHC 2021 (Areas: Bajhang and Darchula; columns: Total/Male/Female number and percent)",
+    "table_number": 86
+  },
+  {
+    "filename": "table_087_page147.csv",
+    "page": 147,
+    "description": "Table 18: Population by five year age groups and sex, NPHC 2021 (visible portion including age-group breakdown for Baitadi and partial Dadeldhura, plus preceding age rows)",
+    "table_number": 87
+  },
+  {
+    "filename": "table_088_page148.csv",
+    "page": 148,
+    "description": "Table 18: Population by five year age groups and sex, NPHC 2021 (visible section: age groups 40\u201344 to 95+ and areas Doti and Achham partial)",
+    "table_number": 88
+  },
+  {
+    "filename": "table_089_page149.csv",
+    "page": 149,
+    "description": "Table 18: Population by five year age groups and sex, NPHC 2021 (section above Kailali; age groups 10-14 to 95+)",
+    "table_number": 89
+  },
+  {
+    "filename": "table_090_page149.csv",
+    "page": 149,
+    "description": "Kailali: Population by five year age groups and sex (All Ages and age groups 00-04 to 85-89)",
+    "table_number": 90
+  },
+  {
+    "filename": "table_091_page150.csv",
+    "page": 150,
+    "description": "Table 18: Population by five year age groups and sex, NPHC 2021 (shown portion including final overall rows and Kanchanpur district by age group, totals and percentages for Total/Male/Female).",
+    "table_number": 91
+  }
+]
