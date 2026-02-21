@@ -1,6 +1,6 @@
 # Documentation
 
-Comparing Nepal's 2021 Census results against 2011 population projections for 2021 (medium variant)
+Comparing Nepal's 2021 Census results against 2011 population projections for 2021 (medium variant).
 
 ## Disclaimers
 
